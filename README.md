@@ -52,3 +52,12 @@ See [docs/TECHNICAL.md](docs/TECHNICAL.md).
   [GC porting guide](https://gist.github.com/quatric/257a40993345c2c7568b9154c00186fd).
 
 No game data is included. You need your own legally obtained disc image.
+
+Copyright (c) 2026 quatric
+
+
+---
+
+## Contact
+
+- Discord: https://discord.gg/GDsUqK498S
