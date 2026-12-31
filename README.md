@@ -53,7 +53,7 @@ See [docs/TECHNICAL.md](docs/TECHNICAL.md).
 
 No game data is included. You need your own legally obtained disc image.
 
-Copyright (c) 2026 quatric
+Copyright (c) 2026-2027 quatric
 
 
 ---
